@@ -357,6 +357,6 @@ Proprietary - Articence Technical Evaluation
 
 ---
 
-**Author**: [Your Name]  
-**Date**: February 2025  
-**Contact**: [Your Email]
+Aditya Maurya
+03.02.2026
+
